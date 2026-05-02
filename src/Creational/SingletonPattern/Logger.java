@@ -1,4 +1,4 @@
-package SingletonPattern;
+package Creational.SingletonPattern;
 import java.time.Instant;
 
 /*

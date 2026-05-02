@@ -1,4 +1,4 @@
-package SingletonPattern;
+package Creational.SingletonPattern;
 
 public class SingletonEager {
     private static final SingletonEager singletonEager = new SingletonEager();

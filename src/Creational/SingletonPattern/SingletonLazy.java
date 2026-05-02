@@ -1,4 +1,4 @@
-package SingletonPattern;
+package Creational.SingletonPattern;
 
 public class SingletonLazy {
     private SingletonLazy(){}
